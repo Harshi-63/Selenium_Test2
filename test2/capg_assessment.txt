@@ -1,0 +1,132 @@
+Write a script to:
+Open https://www.demowebshop.tricentis.com
+Navigate to Books
+Add first book to cart 
+Click Shopping Cart
+Verify the product is present in the cart.
+
+
+Write a Selenium script to:
+Open https://www.demowebshop.tricentis.com
+Navigate to Electronics
+Use XPath contains() to locate the Cell Phones category
+Click it.
+
+
+Write a Selenium script to:
+Open https://the-internet.herokuapp.com/dynamic_loading/1
+Click Start
+Wait until the Hello World text appears
+Print the text.
+
+
+Write a script to:
+Open https://the-internet.herokuapp.com/dynamic_controls
+Click Remove
+Wait until Add button becomes clickable
+Click Add
+
+
+Write a Selenium script to:
+Open https://demoqa.com/select-menu
+Select "Group 2, option 1" from the Select Value dropdown
+Verify the selected value.
+
+
+
+Write a Selenium script to:
+Open https://demoqa.com/select-menu
+Scroll to Standard multi select
+Select Volvo, Saab, and Opel
+Print all selected options.
+
+
+Write a Selenium script to:
+Open https://demoqa.com/menu/
+Hover over Main Item 2
+Hover over SUB SUB LIST
+Click Sub Sub Item 1
+
+
+Write a Selenium script to:
+Open https://demoqa.com/droppable
+Drag Drag me element
+Drop it on Drop here
+Verify text changes to Dropped!
+
+
+Write a Selenium script to:
+Open https://the-internet.herokuapp.com/javascript_alerts
+Click JS Confirm
+Accept the alert
+Verify result text shows You clicked: Ok
+
+
+Write a Selenium script to:
+Open https://the-internet.herokuapp.com/upload
+Upload a file from local system
+Click Upload
+Verify uploaded file name.
+
+
+Write a Selenium script to:
+Open https://the-internet.herokuapp.com/download
+Download any file
+Verify the file is downloaded in the Downloads folder using Python.
+
+
+Write a script to:
+Open https://demowebshop.tricentis.com
+Add any two products from Books
+Navigate to Shopping Cart
+Verify total number of products added is 2.
+
+
+Write a Selenium script that:
+Open https://demowebshop.tricentis.com
+Navigate to Books
+Add all books priced below $20 to cart
+
+
+Write the steps to read the data from excel
+
+
+Write the syntax for the xpath to locate the elements using
+	*	attributes
+	*	text
+	*	group indexing
+	*	contains
+
+
+#########################################################################################################
+
+1. Which locator is generally the fastest in Selenium?
+2. Which wait is recommended for handling dynamic elements in Selenium?
+3. Which Selenium class is used to handle dropdown listboxes?
+
+
+
+my repo link
+https://github.com/Shresth-k/selenium_qs_shresth_capg.git
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
